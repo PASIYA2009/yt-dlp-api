@@ -1,0 +1,3 @@
+# Netscape HTTP Cookie File
+# Methana oyage YouTube cookies paste karanna (export karapu cookies.txt eke aduwe content eka).
+# Me lines 2 ain karala, ohoma paste karanna epa - "# Netscape HTTP Cookie File" header eka thiyenna one.
